@@ -1,0 +1,69 @@
+@startuml credit-components
+!include <C4/C4_Component>
+
+title ADR-003 · C4 L3 · Компоненты одного контейнера «Кредитное API»
+LAYOUT_TOP_DOWN()
+skinparam backgroundColor #FFFFFF
+skinparam nodesep 35
+skinparam ranksep 55
+
+Boundary(channels, "Каналы · HTTPS-клиенты") {
+    Container_Ext(website, "Backend сайта", "PHP", "Лид / паспорт и согласие")
+    Container_Ext(ibank, "Интернет-банк", ".NET Framework 4.5", "Проверенная идентичность")
+    Container_Ext(frontui, "Рабочее место отделения", "Delphi + HTTPS-расширение", "Проверка личности")
+}
+
+Container_Boundary(api, "Кредитное API · Java Spring Boot") {
+    Component(rest, "Входной REST API", "Spring MVC / Security", "Авторизация, роли и поиск")
+    Component(queries, "Каталог и проекции", "Java", "Условия, статусы, счета,\nверифицированный телефон")
+    Component(applications, "Заявки", "Java", "Журнал, тот же applicationId")
+    Component(otp, "OTP и уведомления", "Java", "Согласие на условия/счёт")
+    Component(exchange, "Обмен событиями", "Spring Kafka", "Outbox/inbox, повторы, DLQ")
+}
+
+ContainerDb_Ext(db, "БД Кредитного API", "MS SQL", "Проекции, журнал, OTP, outbox")
+Container_Ext(kafka, "Шина событий", "Kafka", "Новый путь без суточного batch")
+Container_Ext(pipeline, "Кредитный конвейер", "Camunda / Java / Oracle", "Каталог, процесс и решения;\nускоренная очередь предодобренных")
+Container_Ext(scoring, "Основной скоринг", "Python / Flask / PostgreSQL", "Заявки; свежие признаки")
+Container_Ext(precalc, "Предодобренные\nпредложения", "Python / PostgreSQL", "Выделенные модель/данные;\nвне пика и квоты")
+Container_Ext(adapter, "Адаптер АБС", "Java Spring Boot", "Лимиты Oracle, идемпотентность")
+System_Ext(abs, "АБС", "Oracle / PL/SQL; outbox\nи финальное зачисление")
+System_Ext(bki, "БКИ", "Онлайн-история по согласию")
+System_Ext(sms, "СМС-шлюз", "Доставка OTP и статусов")
+System_Ext(crm, "CRM кол-центра", "Очередь кредитных лидов")
+Person(underwriter, "Кредитный бэк-офис", "Ручное рассмотрение — UC5")
+Person(operator, "Оператор кол-центра", "Обратный звонок — UC1")
+
+Rel_R(website, rest, "Лид / анкета", "REST/HTTPS")
+Rel_R(ibank, rest, "Каталог, заявка, OTP", "REST/HTTPS")
+Rel_R(frontui, rest, "Продолжает заявку", "REST/HTTPS; роли")
+Rel_R(rest, queries, "Читает проекции", "Java")
+Rel_D(rest, applications, "Подаёт / продолжает", "Java")
+Rel_R(applications, otp, "Запрашивает / проверяет OTP", "Java")
+Rel_D(queries, db, "Читает", "SQL/TLS")
+Rel_D(applications, db, "Журнал / условия / outbox", "SQL/TLS")
+Rel_D(otp, db, "Хранит OTP / согласия", "SQL/TLS")
+Rel_R(exchange, db, "Проекции / outbox", "SQL/TLS")
+Rel_U(exchange, otp, "Передаёт статус", "Java")
+Rel_R(otp, sms, "Отправляет OTP / СМС", "HTTPS")
+
+BiRel_D(exchange, kafka, "Команды / проекции", "Kafka/TLS")
+BiRel_D(kafka, pipeline, "Заявки / каталог / решения", "Kafka/TLS")
+Rel_R(pipeline, scoring, "Скоринг / перескоринг", "REST/HTTPS")
+Rel_D(scoring, bki, "Запрашивает историю", "REST/HTTPS")
+Rel_D(kafka, scoring, "Обновляет признаки", "Kafka/TLS")
+BiRel_R(kafka, precalc, "Данные / предложения", "Kafka/TLS")
+BiRel_L(kafka, adapter, "Выдача / события АБС", "Kafka/TLS")
+Rel_D(adapter, abs, "Читает outbox; зачисляет", "JDBC/TLS, PL/SQL")
+Rel_D(kafka, crm, "Передаёт лид", "Kafka/TLS")
+Rel_U(underwriter, pipeline, "Принимает решение", "HTTPS/UI Camunda")
+Rel_U(operator, crm, "Обрабатывает лид", "HTTPS/UI")
+
+Lay_D(website, ibank)
+Lay_D(ibank, frontui)
+Lay_R(channels, api)
+Lay_D(applications, exchange)
+Lay_R(crm, pipeline)
+
+SHOW_LEGEND()
+@enduml
