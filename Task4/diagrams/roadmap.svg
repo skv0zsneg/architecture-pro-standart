@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2460" height="1180" viewBox="0 0 2460 1180">
+<title>М1–М12 — депозиты и кредиты</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<path fill="none" d="M20 10h2420v34H20z"/>
+<text x="22" y="35.906" fill="#333" font-family="Helvetica" font-size="26" font-weight="700">Банк «Стандарт» · Roadmap на 12 месяцев</text>
+<path fill="#f5f5f5" stroke="#999" d="M20.5 54.5h240v106h-240z"/>
+<text x="140" y="115" font-family="Helvetica" font-size="18" font-weight="bold" text-anchor="middle">СИСТЕМЫ</text>
+<path fill="#f5f5f5" stroke="#999" d="M280.5 54.5h1080v32h-1080z"/>
+<text x="820" y="78" font-family="Helvetica" font-size="18" font-weight="bold" text-anchor="middle">М1–М6 · депозитный MVP</text>
+<path fill="#f5f5f5" stroke="#999" d="M1360.5 54.5h1080v32h-1080z"/>
+<text x="1900" y="78" font-family="Helvetica" font-size="18" font-weight="bold" text-anchor="middle">М7–М12 · автоматизация и кредиты</text>
+<path fill="#f5f5f5" stroke="#999" d="M280.5 90.5h540v32h-540z"/>
+<text x="550" y="113.5" font-family="Helvetica" font-size="17" font-weight="bold" text-anchor="middle">I квартал</text>
+<path fill="#f5f5f5" stroke="#999" d="M820.5 90.5h540v32h-540z"/>
+<text x="1090" y="113.5" font-family="Helvetica" font-size="17" font-weight="bold" text-anchor="middle">II квартал</text>
+<path fill="#f5f5f5" stroke="#999" d="M1360.5 90.5h540v32h-540z"/>
+<text x="1630" y="113.5" font-family="Helvetica" font-size="17" font-weight="bold" text-anchor="middle">III квартал</text>
+<path fill="#f5f5f5" stroke="#999" d="M1900.5 90.5h540v32h-540z"/>
+<text x="2170" y="113.5" font-family="Helvetica" font-size="17" font-weight="bold" text-anchor="middle">IV квартал</text>
+<path fill="#fff" stroke="#ccc" d="M280.5 126.5h180v34h-180z"/>
+<text x="370" y="150.5" font-family="Helvetica" font-size="17" text-anchor="middle">М1</text>
+<path fill="#fff" stroke="#ccc" d="M460.5 126.5h180v34h-180z"/>
+<text x="550" y="150.5" font-family="Helvetica" font-size="17" text-anchor="middle">М2</text>
+<path fill="#fff" stroke="#ccc" d="M640.5 126.5h180v34h-180z"/>
+<text x="730" y="150.5" font-family="Helvetica" font-size="17" text-anchor="middle">М3</text>
+<path fill="#fff" stroke="#ccc" d="M820.5 126.5h180v34h-180z"/>
+<text x="910" y="150.5" font-family="Helvetica" font-size="17" text-anchor="middle">М4</text>
+<path fill="#fff" stroke="#ccc" d="M1000.5 126.5h180v34h-180z"/>
+<text x="1090" y="150.5" font-family="Helvetica" font-size="17" text-anchor="middle">М5</text>
+<path fill="#ffe6cc" stroke="#d79b00" d="M1180.5 126.5h180v34h-180z"/>
+<text x="1270" y="150.5" font-family="Helvetica" font-size="17" font-weight="bold" text-anchor="middle">М6 · MVP</text>
+<path fill="#fff" stroke="#ccc" d="M1360.5 126.5h180v34h-180z"/>
+<text x="1450" y="150.5" font-family="Helvetica" font-size="17" text-anchor="middle">М7</text>
+<path fill="#fff" stroke="#ccc" d="M1540.5 126.5h180v34h-180z"/>
+<text x="1630" y="150.5" font-family="Helvetica" font-size="17" text-anchor="middle">М8</text>
+<path fill="#fff" stroke="#ccc" d="M1720.5 126.5h180v34h-180z"/>
+<text x="1810" y="150.5" font-family="Helvetica" font-size="17" text-anchor="middle">М9</text>
+<path fill="#fff" stroke="#ccc" d="M1900.5 126.5h180v34h-180z"/>
+<text x="1990" y="150.5" font-family="Helvetica" font-size="17" text-anchor="middle">М10</text>
+<path fill="#fff" stroke="#ccc" d="M2080.5 126.5h180v34h-180z"/>
+<text x="2170" y="150.5" font-family="Helvetica" font-size="17" text-anchor="middle">М11</text>
+<path fill="#ffe6cc" stroke="#d79b00" d="M2260.5 126.5h180v34h-180z"/>
+<text x="2350" y="150.5" font-family="Helvetica" font-size="17" font-weight="bold" text-anchor="middle">М12 · цель</text>
+<path fill="#fff2cc" d="M280 184h2160v70H280zm0 80h2160v70H280zm0 80h2160v70H280zm0 80h2160v70H280zm0 80h2160v120H280zm0 130h2160v120H280zm0 130h2160v70H280zm0 80h2160v70H280zm0 80h2160v70H280zm0 80h2160v70H280zm0 80h2160v70H280z"/>
+<path fill="#f5f5f5" stroke="#999" d="M20.5 184.5h240v70h-240z"/>
+<text x="77.078" y="225.703" font-family="Helvetica" font-size="18" font-weight="400">Общие работы</text>
+<path fill="#f5f5f5" stroke="#999" d="M20.5 264.5h240v70h-240z"/>
+<text x="68.547" y="305.703" font-family="Helvetica" font-size="18" font-weight="400">Инфраструктура</text>
+<path fill="#f5f5f5" stroke="#999" d="M20.5 344.5h240v70h-240z"/>
+<text x="121.438" y="385.703" font-family="Helvetica" font-size="18" font-weight="400">АБС</text>
+<path fill="#f5f5f5" stroke="#999" d="M20.5 424.5h240v70h-240z"/>
+<text x="53.438" y="465.703" font-family="Helvetica" font-size="18" font-weight="400">Kafka / адаптер АБС</text>
+<path fill="#f5f5f5" stroke="#999" d="M20.5 504.5h240v120h-240z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="61.641" y="559.906">Сервис депозитов</text>
+<text x="93.813" y="581.5">SMS-шлюз</text>
+</g>
+<path fill="#f5f5f5" stroke="#999" d="M20.5 634.5h240v120h-240z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="118.734" y="689.906">Сайт</text>
+<text x="76.516" y="711.5">Интернет-банк</text>
+</g>
+<path fill="#f5f5f5" stroke="#999" d="M20.5 764.5h240v70h-240z"/>
+<text x="99.547" y="805.703" font-family="Helvetica" font-size="18" font-weight="400">CC банка</text>
+<path fill="#f5f5f5" stroke="#999" d="M20.5 844.5h240v70h-240z"/>
+<text x="63.156" y="885.703" font-family="Helvetica" font-size="18" font-weight="400">Экспортер ставок</text>
+<path fill="#f5f5f5" stroke="#999" d="M20.5 924.5h240v70h-240z"/>
+<text x="51.391" y="965.703" font-family="Helvetica" font-size="18" font-weight="400">ИС партнерского CC</text>
+<path fill="#f5f5f5" stroke="#999" d="M20.5 1004.5h240v70h-240z"/>
+<text x="63.609" y="1045.703" font-family="Helvetica" font-size="18" font-weight="400">Приемка и запуск</text>
+<path fill="#f5f5f5" stroke="#999" d="M20.5 1084.5h240v70h-240z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="53.516" y="1114.906">Кредитные системы</text>
+<text x="70.953" y="1136.5">(обзорно, Task5)</text>
+</g>
+<path fill="none" stroke="#d6b656" stroke-dasharray="3 3" stroke-miterlimit="10" d="M1360.5 160.5v994"/>
+<path fill="#ffe6cc" stroke="#d79b00" d="M286.5 194.5h168v50h-168z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="349.094" y="214.313">T4-01</text>
+<text x="328.703" y="233.5">Контракты</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M466.5 274.5h168v50h-168z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="529.094" y="294.313">T4-02</text>
+<text x="484.063" y="313.5">Среды и доступы</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M466.5 354.5h168v50h-168z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="529.094" y="374.313">T4-03</text>
+<text x="486.875" y="393.5">Ставки и заявки</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M646.5 434.5h78v50h-78z"/>
+<g font-family="Helvetica" font-size="14" font-weight="400">
+<text x="666.703" y="455.703">T4-04</text>
+<text x="667.078" y="472.5">Kafka</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M736.5 434.5h78v50h-78z"/>
+<g font-family="Helvetica" font-size="14" font-weight="400">
+<text x="756.703" y="455.703">T4-05</text>
+<text x="746.938" y="472.5">Адаптер</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M826.5 514.5h78v46h-78z"/>
+<g font-family="Helvetica" font-size="14" font-weight="400">
+<text x="846.703" y="533.703">T4-06</text>
+<text x="853.703" y="550.5">API</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M916.5 644.5h168v46h-168z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="979.094" y="662.313">T4-07</text>
+<text x="940.5" y="681.5">Каталог и лиды</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M916.5 698.5h168v46h-168z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="944.75" y="716.313">T4-08 · Заявки</text>
+<text x="928.953" y="735.5">Кеш справочников</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M916.5 568.5h168v46h-168z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="979.094" y="586.313">T4-09</text>
+<text x="957.234" y="605.5">OTP и SMS</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M826.5 774.5h258v50h-258z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="871.641" y="794.313">T4-10 · Лиды и ставки</text>
+<text x="843.828" y="813.5">Локальная копия PostgreSQL</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M826.5 854.5h258v50h-258z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="868.625" y="874.313">T4-11 · Экспорт ставок</text>
+<text x="872.953" y="893.5">CSV / SFTP / повторы</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M646.5 934.5h438v50h-438z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="712.094" y="954.313">T4-12 · Прием файлов и подтверждение</text>
+<text x="741.703" y="973.5">Версии и контроль срока ставок</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M1096.5 1014.5h168v50h-168z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="1159.094" y="1034.313">T4-13</text>
+<text x="1109.234" y="1053.5">Сквозная приемка</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M736.5 274.5h348v50h-348z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="819.391" y="294.313">T4-14 · Резервирование</text>
+<text x="805.359" y="313.5">Два ЦОД и восстановление</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M1276.5 1014.5h78v50h-78z"/>
+<g font-family="Helvetica" font-size="14" font-weight="400">
+<text x="1296.703" y="1035.703">T4-15</text>
+<text x="1291.703" y="1052.5">Запуск</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M1366.5 354.5h528v50h-528z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="1439.391" y="374.313">T4-16 · Автооткрытие всего депозитного каталога</text>
+<text x="1509" y="393.5">Персональные условия заранее</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M1906.5 514.5h348v46h-348z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="1972.844" y="532.313">T4-17 · Автопоток в каналах</text>
+<text x="1977.547" y="551.5">В отделении только фронт</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M2266.5 1014.5h78v50h-78z"/>
+<g font-family="Helvetica" font-size="14" font-weight="400">
+<text x="2286.703" y="1035.703">T4-18</text>
+<text x="2272.266" y="1052.5">Депозиты</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M1366.5 1094.5h168v50h-168z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="1429.094" y="1114.313">T4-19</text>
+<text x="1408.703" y="1133.5">Контракты</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M1546.5 1094.5h348v50h-348z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="1597.063" y="1114.313">T4-20 · АБС, конвейер и скоринг</text>
+<text x="1586.188" y="1133.5">События вместо суточных обменов</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M1906.5 1094.5h348v50h-348z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="1951.469" y="1114.313">T4-21 · API, предложения, каналы</text>
+<text x="1963.406" y="1133.5">Онлайн-заявки и предрасчеты</text>
+</g>
+<path fill="#ffe6cc" stroke="#d79b00" d="M2356.5 1014.5h78v50h-78z"/>
+<g font-family="Helvetica" font-size="14" font-weight="400">
+<text x="2376.703" y="1035.703">T4-22</text>
+<text x="2365.656" y="1052.5">Кредиты</text>
+</g>
+<g stroke="#666" stroke-miterlimit="10">
+<path fill="none" d="M1264.5 1039.5h3.88"/>
+<path fill="#666" d="m1275.38 1039.5-7 3.5v-7Z"/>
+</g>
+</svg>
