@@ -1,0 +1,72 @@
+@startuml
+!include <C4/C4_Container>
+
+title ADR-001 · Депозиты и накопительные счета · MVP M6\nC4 L2 — интернет-банк и АБС
+
+LAYOUT_TOP_DOWN()
+skinparam backgroundColor #FFFFFF
+skinparam linetype polyline
+skinparam nodesep 70
+skinparam ranksep 90
+
+Person(existing, "Клиент интернет-банка")
+Person(prospect, "Новый клиент", "Лид → визит")
+Person(cc_operator, "Оператор кол-центра")
+Person(front, "Фронт-офис")
+Person(credit_bo, "Кредитный бэк-офис")
+Person(deposit_bo, "Депозитный бэк-офис")
+
+System_Ext(website, "Сайт банка", "PHP / React · каталог, лиды")
+System_Ext(callcenter, "Кол-центр банка", "React / Java / PostgreSQL")
+System_Ext(sms, "СМС-шлюз банка")
+System_Ext(telecom, "Телеком-оператор", "Доставка клиентам")
+
+System_Boundary(ib, "Интернет-банк") {
+  Container(ib_web, "Web-приложение", "ASP.NET MVC / .NET Framework 4.5", "Платформа + модуль банка; без Kafka")
+  ContainerDb(ib_db, "БД интернет-банка", "MS SQL", "Штатные данные платформы")
+  Container(deposits, "Сервис депозитов [новый]", "Java Spring Boot", "API, заявки, read model, OTP/СМС")
+  ContainerDb(deposits_db, "БД депозитов [новая]", "MS SQL · отдельная БД", "Каталог, счета/телефон, согласия, статусы, outbox")
+}
+
+ContainerQueue(kafka, "Шина событий", "Kafka", "Разделение топиков/ACL")
+
+System_Boundary(abs, "АБС") {
+  Container(abs_adapter, "Адаптер АБС [новый]", "Java Spring Boot", "Лимиты, пакетный outbox, сверка")
+  ContainerDb(abs_db, "БД и логика АБС", "Oracle / PL/SQL", "Мастер, роли, transactional outbox")
+  Container(abs_ui, "Клиент АБС", "Delphi", "Ролевые формы, ручное открытие")
+}
+
+Rel_D(existing, ib_web, "Каталог, заявка, OTP, статус", "HTTPS")
+Rel_D(prospect, website, "Каталог, лид/согласие", "HTTPS")
+Rel_R(ib_web, ib_db, "Авторизация", "TDS/TLS")
+Rel_D(ib_web, deposits, "API; контекст клиента", "REST/HTTPS")
+Rel_R(website, deposits, "Каталог; лид", "REST/HTTPS")
+Rel_R(deposits, deposits_db, "Проекции; заявки/outbox", "TDS/TLS")
+
+Rel_D(deposits, kafka, "Лиды, заявки, согласия", "Kafka/TLS")
+Rel_U(kafka, deposits, "Ставки, счета/телефон,\nстатусы", "Kafka/TLS")
+Rel_D(kafka, abs_adapter, "Команды заявок/ставок", "Kafka/TLS")
+Rel_U(abs_adapter, kafka, "Публикации и результаты", "Kafka/TLS")
+Rel_D(abs_adapter, abs_db, "PL/SQL; outbox/снимок", "JDBC/TCPS")
+Rel_R(abs_ui, abs_db, "Ролевые операции", "Oracle Net/TCPS")
+
+BiRel_R(callcenter, kafka, "В АБС: запрос ставки\nВ CRM: лид, результат", "Kafka/TLS · Java")
+Rel_D(cc_operator, callcenter, "Работа с лидом", "HTTPS")
+Rel_(cc_operator, prospect, "Звонок", "Телефония", "-[norank]->>")
+Rel_D(prospect, front, "UC-02: идентификация", "Личный визит")
+Rel_D(front, abs_ui, "Документы, согласие", "GUI")
+Rel_D(credit_bo, abs_ui, "UC-06: ставки/XLS", "GUI")
+Rel_D(deposit_bo, abs_ui, "UC-04: открыть", "GUI")
+
+Rel_R(deposits, sms, "OTP и уведомления", "HTTPS")
+Rel_D(sms, telecom, "Текст, адресат", "Защищенный канал")
+Rel_(telecom, existing, "OTP, ставка, открытие", "SMS", "-[norank]->>")
+Rel_(telecom, prospect, "Ставка, открытие", "SMS", "-[norank]->>")
+
+Lay_D(ib_db, deposits_db)
+Lay_D(deposits_db, kafka)
+Lay_R(front, credit_bo)
+Lay_R(credit_bo, deposit_bo)
+Lay_R(kafka, telecom)
+SHOW_LEGEND()
+@enduml
