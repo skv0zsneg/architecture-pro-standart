@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1730" viewBox="0 0 1900 1730">
+<title>AS-IS — каналы, кол-центры и SMS</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<path fill="none" d="M30 25h1840v50H30z"/>
+<text x="32" y="58" font-family="Helvetica" font-size="28" font-weight="700">AS-IS — каналы обслуживания</text>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M30.5 100.5h1840v80H30.5z"/>
+<text x="42" y="147.109" font-family="Helvetica" font-size="19" font-weight="400">Через сайт и интернет-банк депозиты и кредиты не продаются.</text>
+<path fill="#d5e8d4" stroke="#82b366" d="M30.5 330.5h230v110h-230z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="110.625" y="367.5">Клиент</text>
+<text x="56.234" y="391.5">Цифровые каналы</text>
+<text x="70.266" y="415.5">и звонки в банк</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M480.5 220.5h330v100h-330z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="590.859" y="252.5">Сайт банка</text>
+<text x="590.141" y="276.5">PHP / React</text>
+<text x="559.516" y="300.5">Только маркетинг</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M480.5 390.5h380v140h-380z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="599.469" y="430.5">Интернет-банк</text>
+<text x="503.266" y="454.5">ASP.NET MVC / .NET Framework 4.5</text>
+<text x="527.297" y="478.5">MS SQL; монолит подрядчика</text>
+<text x="546.234" y="502.5">Платежи и текущие счета</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M1460.5 390.5h380v170h-380z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1629.359" y="421.5">АБС</text>
+<text x="1540.5" y="445.5">Delphi / Oracle / PL/SQL</text>
+<text x="1497.813" y="469.5">Фронт и два изолированных БО</text>
+<text x="1482.125" y="493.5">Обращение / согласованная ставка</text>
+<text x="1514.609" y="517.5">Собственная команда банка</text>
+<text x="1503.938" y="541.5">БД: только вертикальный рост</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M1460.5 220.5h380v100h-380z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1544.875" y="252.5">Депозитный бэк-офис</text>
+<text x="1539.063" y="276.5">Вручную обрабатывает</text>
+<text x="1541.453" y="300.5">обращение кол-центра</text>
+</g>
+<g stroke="#6c8ebf" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M1780 320v59.76"/>
+<path fill="#6c8ebf" d="m1780 387.76-4-8h8Z"/>
+</g>
+<path fill="none" d="M1460 320h300v65h-300z"/>
+<g font-family="Helvetica" font-size="16" font-weight="400">
+<text x="1462" y="341">2. Обработать заранее;</text>
+<text x="1462" y="360.188">зафиксировать ставку</text>
+<text x="1462" y="379.375">Delphi; транспорт не задан</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M480.5 680.5h330v100h-330z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="512.5" y="724.5">Оператор кол-центра банка</text>
+<text x="565.438" y="748.5">200 сотрудников</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M1080.5 680.5h450v140h-450z"/>
+<g font-family="Helvetica" font-size="19" font-weight="400">
+<text x="1134.125" y="722.906">Платформа кол-центра банка — CRM</text>
+<text x="1140.234" y="745.703">React / Java Spring Boot / PostgreSQL</text>
+<text x="1129.734" y="768.5">Микросервисы, инфраструктура банка</text>
+<text x="1112.484" y="791.297">Подрядчик: полное сопровождение, 5 чел.</text>
+</g>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M930.5 220.5h490v140h-490z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="940" y="253.516">Сайт: форма заявки/лида и передача</text>
+<text x="940" y="275.109">в кол-центр не заданы.</text>
+<text x="940" y="296.703">Интернет-банк: одна активная группа</text>
+<text x="940" y="318.297">серверов/ЦОД, резервный ЦОД —</text>
+<text x="940" y="339.891">с переключением.</text>
+</g>
+<g stroke="#666" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M270.24 357.5H340V270h129.76"/>
+<path fill="#666" d="m262.24 357.5 8-4v8ZM477.76 270l-8 4v-8Z"/>
+</g>
+<path fill="none" d="M30 220h290v70H30z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="32" y="243">Просмотр маркетинга</text>
+<text x="32" y="263.391">Web; протокол не задан</text>
+</g>
+<g stroke="#666" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M270.24 407H400v25h69.76"/>
+<path fill="#666" d="m262.24 407 8-4v8Zm215.52 25-8 4v-8Z"/>
+</g>
+<path fill="none" d="M170 470h280v70H170z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="172" y="493">Самообслуживание</text>
+<text x="172" y="513.391">Web; протокол не задан</text>
+</g>
+<g stroke="#6c8ebf" stroke-miterlimit="10" stroke-width="3">
+<path fill="none" d="M872.85 460.5h575.3"/>
+<path fill="#6c8ebf" d="m863.85 460.5 9-4.5v9Zm593.3 0-9 4.5v-9Z"/>
+</g>
+<path fill="none" d="M900 480h530v100H900z"/>
+<g font-family="Helvetica" font-size="19" font-weight="400">
+<text x="1050.328" y="505">Платежи / текущие счета</text>
+<text x="1004" y="527.797">ПРЯМОЙ ДОСТУП к БД Oracle АБС</text>
+<text x="1024.734" y="550.594">Драйвер и протокол не заданы</text>
+</g>
+<g stroke="#666" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M145 450.24V730h324.76"/>
+<path fill="#666" d="m145 442.24 4 8h-8ZM477.76 730l-8 4v-8Z"/>
+</g>
+<path fill="none" d="M170 620h300v80H170z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="172" y="644">Обращение / консультация</text>
+<text x="172" y="665.594">Телефон; протокол не задан</text>
+</g>
+<g stroke="#6c8ebf" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M820.24 730h249.52"/>
+<path fill="#6c8ebf" d="m812.24 730 8-4v8Zm265.52 0-8 4v-8Z"/>
+</g>
+<path fill="none" d="M820 750h250v80H820z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="851.547" y="774">Работа с обращением</text>
+<text x="851.391" y="795.594">UI; протокол не задан</text>
+</g>
+<g stroke="#6c8ebf" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M1530 750h120V570.24"/>
+<path fill="#6c8ebf" d="m1650 562.24 4 8h-8Z"/>
+</g>
+<path fill="none" d="M1670 600h200v100h-200z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="1672" y="624">1. Передача</text>
+<text x="1672" y="645.594">обращения</text>
+<text x="1672" y="667.188">в АБС</text>
+<text x="1672" y="688.781">Протокол не задан</text>
+</g>
+<path fill="none" d="M30 870h1840v50H30z"/>
+<text x="32" y="897" font-family="Helvetica" font-size="22" font-weight="700">Партнёрский кол-центр — внешняя компания</text>
+<path fill="#d5e8d4" stroke="#82b366" d="M30.5 960.5h230v100h-230z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="110.625" y="1004.5">Клиент</text>
+<text x="64.547" y="1028.5">Звонок партнёру</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M480.5 960.5h330v100h-330z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="552.141" y="1004.5">Оператор партнёра</text>
+<text x="565.438" y="1028.5">100 сотрудников</text>
+</g>
+<path fill="#e1d5e7" stroke="#9673a6" d="M1080.5 960.5h400v100h-400z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1173.766" y="992.5">Внешняя ИС партнёра</text>
+<text x="1212.313" y="1016.5">Стек не задан</text>
+<text x="1138.906" y="1040.5">Автообмен с банком не задан</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M1530.5 960.5h340v100h-340z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1635.906" y="1004.5">Бизнес банка</text>
+<text x="1565.281" y="1028.5">Подразделение не уточнено</text>
+</g>
+<g stroke="#666" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M270.24 1010h199.52"/>
+<path fill="#666" d="m262.24 1010 8-4v8Zm215.52 0-8 4v-8Z"/>
+</g>
+<path fill="none" d="M270 1030h200v65H270z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="310.391" y="1054">Консультация</text>
+<text x="331.813" y="1075.594">Телефон</text>
+</g>
+<g stroke="#9673a6" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M820.24 1010h249.52"/>
+<path fill="#9673a6" d="m812.24 1010 8-4v8Zm265.52 0-8 4v-8Z"/>
+</g>
+<path fill="none" d="M820 1030h250v65H820z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="864.344" y="1054">Работа в своей ИС</text>
+<text x="856.75" y="1075.594">Интерфейс не задан</text>
+</g>
+<g stroke="#d6b656" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" stroke-dasharray="6 6" d="M1700 1060v90H645v-79.76"/>
+<path fill="#d6b656" d="m645 1062.24 4 8h-8Z"/>
+</g>
+<path fill="none" d="M700 1170h1110v70H700z"/>
+<text x="1115.484" y="1194" font-family="Helvetica" font-size="18" font-weight="400">Скрипты от бизнеса → партнёру</text>
+<path fill="none" d="M30 1260h1840v50H30z"/>
+<text x="32" y="1287" font-family="Helvetica" font-size="22" font-weight="700">3. SMS-приглашение со ставкой в отделение</text>
+<path fill="#d5e8d4" stroke="#82b366" d="M30.5 1370.5h230v100h-230z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="114.047" y="1394.313">Клиент</text>
+<text x="48.828" y="1415.906">Согласованная ставка</text>
+<text x="87.156" y="1437.5">Приглашение</text>
+<text x="92.156" y="1459.094">в отделение</text>
+</g>
+<path fill="#e1d5e7" stroke="#9673a6" d="M480.5 1370.5h300v100h-300z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="587.188" y="1414.5">Внешний</text>
+<text x="543.172" y="1438.5">телеком-оператор</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M1080.5 1370.5h330v100h-330z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1163.188" y="1402.5">SMS-шлюз банка</text>
+<text x="1123.344" y="1426.5">Сопровождение: IT банка</text>
+<text x="1128.906" y="1450.5">совместно с оператором</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M1580.5 1370.5h290v100h-290z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1673.781" y="1402.5">Та же АБС</text>
+<text x="1626.266" y="1426.5">После обработки БО</text>
+<text x="1633.672" y="1450.5">и фиксации ставки</text>
+</g>
+<g stroke="#6c8ebf" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M1580 1420h-159.76"/>
+<path fill="#6c8ebf" d="m1412.24 1420 8-4v8Z"/>
+</g>
+<path fill="none" d="M1415 1450h160v90h-160z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="1440.375" y="1473">Приглашение</text>
+<text x="1451.422" y="1493.391">со ставкой</text>
+<text x="1418.391" y="1513.781">Протокол не задан</text>
+</g>
+<g stroke="#9673a6" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M1080 1420H790.24"/>
+<path fill="#9673a6" d="m782.24 1420 8-4v8Z"/>
+</g>
+<path fill="none" d="M790 1450h280v70H790z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="866.156" y="1474">Передача SMS</text>
+<text x="848.891" y="1495.594">Протокол не задан</text>
+</g>
+<g stroke="#9673a6" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M480 1420H270.24"/>
+<path fill="#9673a6" d="m262.24 1420 8-4v8Z"/>
+</g>
+<path fill="none" d="M270 1450h200v70H270z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="281.938" y="1474">SMS: ставка и визит</text>
+<text x="288.891" y="1495.594">Протокол не задан</text>
+</g>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M30.5 1560.5h1840v130H30.5z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="42" y="1599.313">Голубой — банковская ИС; фиолетовый — внешняя ИС/организация; зелёный — участник; серый — пояснение.</text>
+<text x="42" y="1620.906">Стрелка — поток/действие; двунаправленная — запрос/ответ. Жёлтый пунктир — бизнес-материал: способ передачи неизвестен, автоинтеграция не задана.</text>
+<text x="42" y="1642.5">IT сопровождает ИБ/АБС, рабочие инструменты не заданы. Трансформация — оргроль (10 человек), ИС и инструменты не заданы.</text>
+<text x="42" y="1664.094">Повторные блоки «Клиент» и «АБС» — те же роли/система. Конкретные транспортные протоколы не заданы.</text>
+</g>
+</svg>
