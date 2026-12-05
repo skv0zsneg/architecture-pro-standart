@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1940" height="1320" viewBox="0 0 1940 1320">
+<title>Текущий IT-ландшафт банка «Стандарт»</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<path fill="none" d="M30 20h1880v50H30z"/>
+<text x="32" y="54.703" font-family="Helvetica" font-size="28" font-weight="700">Банк «Стандарт» — текущий IT-ландшафт</text>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M30.5 90.5h260v110h-260z"/>
+<text x="93.609" y="151.5" font-family="Helvetica" font-size="20" font-weight="700">Направление</text>
+<path fill="#b1c9e8" stroke="#6c8ebf" d="M290.5 90.5h810v45h-810z"/>
+<text x="579.781" y="119.906" font-family="Helvetica" font-size="21" font-weight="700">Продажи и маркетинг</text>
+<path fill="#b1c9e8" stroke="#6c8ebf" d="M1100.5 90.5h810v45h-810z"/>
+<text x="1305.313" y="119.906" font-family="Helvetica" font-size="21" font-weight="700">Поддержка операционных процессов</text>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M290.5 135.5h270v65h-270z"/>
+<g font-family="Helvetica" font-size="18" font-weight="700">
+<text x="353.359" y="163.906">Продажи в сети</text>
+<text x="376.859" y="185.5">отделений</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M560.5 135.5h270v65h-270z"/>
+<g font-family="Helvetica" font-size="18" font-weight="700">
+<text x="626.219" y="163.906">Продажи через</text>
+<text x="649.125" y="185.5">кол-центр</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M830.5 135.5h270v65h-270z"/>
+<g font-family="Helvetica" font-size="18" font-weight="700">
+<text x="878.625" y="163.906">Digital-оповещения</text>
+<text x="922.25" y="185.5">клиентов</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M1100.5 135.5h270v65h-270z"/>
+<g font-family="Helvetica" font-size="18" font-weight="700">
+<text x="1167.234" y="163.906">Обслуживание</text>
+<text x="1130.609" y="185.5">депозитных процессов</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M1370.5 135.5h270v65h-270z"/>
+<g font-family="Helvetica" font-size="18" font-weight="700">
+<text x="1437.234" y="163.906">Обслуживание</text>
+<text x="1405.125" y="185.5">кредитных процессов</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M1640.5 135.5h270v65h-270z"/>
+<g font-family="Helvetica" font-size="18" font-weight="700">
+<text x="1720.75" y="163.906">Управление</text>
+<text x="1720.859" y="185.5">договорами</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M30.5 200.5h260v120h-260z"/>
+<g font-family="Helvetica" font-size="18" font-weight="700">
+<text x="110.359" y="245.109">Отделения</text>
+<text x="99.344" y="266.703">50 отделений</text>
+<text x="83.844" y="288.297">500 сотрудников</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M290.5 200.5h270v120h-270z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="368.734" y="256.109">АБС — фронт</text>
+<text x="334.859" y="276.5">Личное обслуживание</text>
+</g>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M560.5 200.5h270v120h-270z"/>
+<text x="695" y="268" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M830.5 200.5h270v120h-270z"/>
+<text x="965" y="268" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#fff2cc" stroke="#d6b656" d="M1100.5 200.5h270v120h-270z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="1148.578" y="235.719">Почта: запрос ставки</text>
+<text x="1163.375" y="256.109">у депозитного БО</text>
+<text x="1134.422" y="276.5">АБС: открытие депозита</text>
+<text x="1138.063" y="296.891">после согласия клиента</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M1370.5 200.5h270v120h-270z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="1448.734" y="256.109">АБС — фронт</text>
+<text x="1389.984" y="276.5">Создание кредитной заявки</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M1640.5 200.5h270v120h-270z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="1718.719" y="245.922">АБС — фронт</text>
+<text x="1696.094" y="266.313">Подпись и загрузка</text>
+<text x="1676.234" y="286.703">документов по депозиту</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M30.5 320.5h260v80h-260z"/>
+<g font-family="Helvetica" font-size="17" font-weight="700">
+<text x="71.078" y="345.922">IT — сопровождение</text>
+<text x="47.156" y="366.313">ИБ: банк 10, подрядчик 10</text>
+<text x="104.313" y="386.703">АБС: банк 20</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M290.5 320.5h1620v80h-1620z"/>
+<text x="304" y="366.703" font-family="Helvetica" font-size="18" font-weight="400">Сопровождение АБС и интернет-банка; SMS-шлюз — совместно с телеком-оператором. Рабочие инструменты IT не заданы.</text>
+<path fill="#d5e8d4" stroke="#82b366" d="M30.5 400.5h260v150h-260z"/>
+<g font-family="Helvetica" font-size="18" font-weight="700">
+<text x="59.625" y="470.906">Депозитный бэк-офис</text>
+<text x="88.844" y="492.5">50 сотрудников</text>
+</g>
+<path fill="#fff2cc" stroke="#d6b656" d="M290.5 400.5h270v150h-270z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="400.578" y="471.109">Почта</text>
+<text x="322.453" y="491.5">Ответ фронту со ставкой</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M560.5 400.5h270v150h-270z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="584.781" y="450.719">АБС — депозитный раздел</text>
+<text x="576.609" y="471.109">Заранее вручную обработать</text>
+<text x="600.375" y="491.5">обращение кол-центра;</text>
+<text x="603.625" y="511.891">зафиксировать ставку</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M830.5 400.5h270v150h-270z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="879.766" y="450.719">АБС → SMS-шлюз →</text>
+<text x="849.766" y="471.109">телеком-оператор → клиент</text>
+<text x="858.125" y="491.5">Приглашение в отделение</text>
+<text x="864.281" y="511.891">с согласованной ставкой</text>
+</g>
+<path fill="#fff2cc" stroke="#d6b656" d="M1100.5 400.5h270v150h-270z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="1181.5" y="440.531">Excel + почта</text>
+<text x="1151.109" y="460.922">Базовая ставка: XLS</text>
+<text x="1162.969" y="481.313">от кредитного БО</text>
+<text x="1140.813" y="501.703">Спецставка: свой Excel</text>
+<text x="1130.484" y="522.094">по оценке риска кред. БО</text>
+</g>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M1370.5 400.5h270v150h-270z"/>
+<text x="1505" y="483" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M1640.5 400.5h270v150h-270z"/>
+<text x="1775" y="483" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#d5e8d4" stroke="#82b366" d="M30.5 550.5h260v160h-260z"/>
+<g font-family="Helvetica" font-size="18" font-weight="700">
+<text x="64.016" y="625.906">Кредитный бэк-офис</text>
+<text x="88.844" y="647.5">50 сотрудников</text>
+</g>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M290.5 550.5h270v160h-270z"/>
+<text x="425" y="638" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M560.5 550.5h270v160h-270z"/>
+<text x="695" y="638" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M830.5 550.5h270v160h-270z"/>
+<text x="965" y="638" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#fff2cc" stroke="#d6b656" d="M1100.5 550.5h270v160h-270z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="1117.438" y="585.328">Excel: только базовая ставка</text>
+<text x="1151.016" y="605.719">ЦБ / риск / портфель</text>
+<text x="1133.641" y="626.109">Ежедневно XLS по почте</text>
+<text x="1160.906" y="646.5">→ депозитный БО</text>
+<text x="1117.063" y="666.891">АБС: риск клиента → письмо</text>
+<text x="1139" y="687.281">с разрешённой оценкой</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M1370.5 550.5h270v160h-270z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="1419.406" y="595.531">Кредитный конвейер</text>
+<text x="1428.797" y="615.922">Работа с заявками</text>
+<text x="1400.578" y="636.313">Конвейер → API скоринга</text>
+<text x="1413.469" y="656.703">→ БКИ (REST, онлайн)</text>
+<text x="1413.906" y="677.094">Решение — сотрудник</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M1640.5 550.5h270v160h-270z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="1669.109" y="615.922">АБС — кредитный раздел</text>
+<text x="1699.297" y="636.313">Учёт и зачисление</text>
+<text x="1661.094" y="656.703">после одобрения конвейера</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M30.5 710.5h260v100h-260z"/>
+<g font-family="Helvetica" font-size="17" font-weight="700">
+<text x="88.328" y="735.719">Кол-центр банка</text>
+<text x="93.5" y="756.109">200 операторов</text>
+<text x="44.641" y="776.5">Подрядчик: 5 сотрудников</text>
+<text x="79.109" y="796.891">на сопровождении</text>
+</g>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M290.5 710.5h270v100h-270z"/>
+<text x="425" y="768" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M560.5 710.5h270v100h-270z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="597.406" y="756.109">CRM кол-центра → АБС</text>
+<text x="608.344" y="776.5">Обращения клиентов</text>
+</g>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M830.5 710.5h270v100h-270z"/>
+<text x="965" y="768" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M1100.5 710.5h270v100h-270z"/>
+<text x="1235" y="768" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M1370.5 710.5h270v100h-270z"/>
+<text x="1505" y="768" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M1640.5 710.5h270v100h-270z"/>
+<text x="1775" y="768" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#d5e8d4" stroke="#82b366" d="M30.5 810.5h260v100h-260z"/>
+<g font-family="Helvetica" font-size="18" font-weight="700">
+<text x="52.625" y="845.109">Партнёрский кол-центр</text>
+<text x="71.984" y="866.703">Внешняя компания</text>
+<text x="83.844" y="888.297">100 сотрудников</text>
+</g>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M290.5 810.5h270v100h-270z"/>
+<text x="425" y="868" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#e1d5e7" stroke="#9673a6" d="M560.5 810.5h270v100h-270z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="598.984" y="835.719">Отдельная внешняя ИС</text>
+<text x="610.953" y="856.109">Скрипты от бизнеса;</text>
+<text x="619.578" y="876.5">способ передачи и</text>
+<text x="608.156" y="896.891">автообмен не заданы</text>
+</g>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M830.5 810.5h270v100h-270z"/>
+<text x="965" y="868" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M1100.5 810.5h270v100h-270z"/>
+<text x="1235" y="868" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M1370.5 810.5h270v100h-270z"/>
+<text x="1505" y="868" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M1640.5 810.5h270v100h-270z"/>
+<text x="1775" y="868" font-family="Helvetica" font-size="18" text-anchor="middle">—</text>
+<path fill="#d5e8d4" stroke="#82b366" d="M30.5 910.5h260v70h-260z"/>
+<g font-family="Helvetica" font-size="17" font-weight="700">
+<text x="45.734" y="930.922">Цифровая трансформация</text>
+<text x="122.938" y="951.313">розницы</text>
+<text x="92.797" y="971.703">10 сотрудников</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M290.5 910.5h1620v70h-1620z"/>
+<text x="304" y="951.703" font-family="Helvetica" font-size="18" font-weight="400">Организационная роль. Используемые ИС и рабочие инструменты не заданы.</text>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M30.5 1000.5h1880v80H30.5z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="42" y="1035.906">Вне этой BCM: сайт (PHP / React) — маркетинг; интернет-банк (.NET 4.5 / MS SQL) — платежи и текущие счета, напрямую с БД АБС.</text>
+<text x="42" y="1057.5">Онлайн-продаж депозитов и кредитов нет; бизнес-владельцы каналов не названы. АБС: Delphi / Oracle / PL/SQL, разделы двух БО изолированы.</text>
+</g>
+<path fill="#fff2cc" stroke="#d6b656" d="M30.5 1095.5h1880v80H30.5z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="42" y="1130.906">Три суточные задержки: B1 — заявки АБС → конвейер (DB). B2 — внутренние данные АБС и конвейера → скоринг (два отдельных потока).</text>
+<text x="42" y="1152.5">B3 — финальные одобрения конвейера → АБС → зачисление. Все три этапа — раз в сутки; онлайн-БКИ и API скоринга их не устраняют.</text>
+</g>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M30.5 1190.5h1880v100H30.5z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="42" y="1214.313">Голубой — банковская ИС; жёлтый — Excel/почта и ручные действия; фиолетовый — внешняя ИС; зелёный — участники/роли; серый — пояснение.</text>
+<text x="42" y="1235.906">«—» — участие/ИС не описаны, а не отсутствие деятельности. → — поток между ИС, не прямой доступ сотрудника ко всем ИС.</text>
+<text x="42" y="1257.5">Строки IT/трансформации — сопровождение и оргроль, не бизнес-пользователи. БО — бэк-офис; ИБ — интернет-банк.</text>
+<text x="42" y="1279.094">REST задан только для БКИ; остальные протоколы не уточнены.</text>
+</g>
+</svg>
