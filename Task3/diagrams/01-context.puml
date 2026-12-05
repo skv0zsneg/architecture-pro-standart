@@ -1,0 +1,52 @@
+@startuml
+!include <C4/C4_Context>
+
+title ADR-001 · Депозиты и накопительные счета · MVP M6\nC4 L1 — контекст
+
+LAYOUT_TOP_DOWN()
+skinparam backgroundColor #FFFFFF
+skinparam linetype polyline
+skinparam nodesep 70
+skinparam ranksep 80
+
+Person(existing, "Клиент интернет-банка")
+Person(prospect, "Новый клиент", "Сайт → отделение")
+Person(cc_operator, "Оператор кол-центра")
+Person(front, "Фронт-офис", "Идентификация, документы")
+Person(credit_bo, "Кредитный бэк-офис", "Базовые ставки")
+Person(deposit_bo, "Депозитный бэк-офис", "Согласование, открытие")
+
+System(ib, "Интернет-банк", "Канал + сервис депозитов банка")
+System_Ext(website, "Сайт банка", "Общий каталог, лиды")
+System_Ext(callcenter, "Кол-центр банка", "CRM, Java-интеграция")
+System_Ext(events, "Обмен событиями", "Kafka")
+System_Ext(abs, "АБС", "Мастер ставок и открытия")
+System_Ext(sms, "СМС-шлюз банка")
+System_Ext(telecom, "Телеком-оператор", "Доставка клиентам")
+
+Rel_D(existing, ib, "Каталог, заявка, OTP, статус", "HTTPS")
+Rel_D(prospect, website, "Каталог, лид/согласие", "HTTPS")
+Rel_R(website, ib, "Каталог; лид", "REST/HTTPS")
+Rel_D(ib, events, "Лиды, заявки, согласия", "Kafka/TLS · новый сервис")
+Rel_U(events, ib, "Ставки, счета/телефон,\nстатусы", "Kafka/TLS")
+Rel_D(events, abs, "Команды заявок/ставок", "Kafka/TLS · адаптер")
+Rel_U(abs, events, "Публикации и результаты", "Kafka/TLS · outbox")
+BiRel_R(callcenter, events, "В АБС: запрос ставки\nВ CRM: лид, результат", "Kafka/TLS")
+
+Rel_D(cc_operator, callcenter, "Работа с лидом", "HTTPS")
+Rel_(cc_operator, prospect, "Звонок", "Телефония", "-[norank]->>")
+Rel_D(prospect, front, "UC-02: идентификация", "Личный визит")
+Rel_R(front, abs, "Документы, согласие", "GUI Delphi")
+Rel_D(credit_bo, abs, "UC-06: ставки/XLS", "GUI Delphi")
+Rel_D(deposit_bo, abs, "UC-04: открыть", "GUI Delphi")
+
+Rel_R(ib, sms, "OTP, СМС", "HTTPS")
+Rel_D(sms, telecom, "Текст, адресат", "Защищенный канал")
+Rel_(telecom, existing, "OTP, ставка, открытие", "SMS", "-[norank]->>")
+Rel_(telecom, prospect, "Ставка, открытие", "SMS", "-[norank]->>")
+
+Lay_D(callcenter, front)
+Lay_R(credit_bo, deposit_bo)
+Lay_R(events, telecom)
+SHOW_LEGEND()
+@enduml

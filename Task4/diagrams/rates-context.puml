@@ -1,0 +1,31 @@
+@startuml rates-context
+!include <C4/C4_Context>
+skinparam backgroundColor #FFFFFF
+
+title ADR-002 — L1: передача публичных ставок в кол-центры
+LAYOUT_LEFT_RIGHT()
+
+Enterprise_Boundary(bank, "Банк «Стандарт»") {
+    Person(backoffice, "Бэк-офис", "Импорт XLS и утверждение ставок")
+    System_Ext(abs, "Существующая АБС", "Мастер ставок: версии, сроки, Oracle outbox")
+    System_Ext(integration, "Интеграционный контур банка", "Адаптер АБС + Kafka; публичные ставки")
+    System(exporter, "Сервис экспорта ставок", "Полные CSV/manifest; SFTP, ACK, повторы")
+    System_Ext(cc, "Внутренняя система CC", "React/Java/PostgreSQL; проекция ставок; сопровождение подрядчика")
+    Person(bankOperator, "Оператор CC банка", "Консультирует по действующим условиям")
+}
+
+Enterprise_Boundary(partnerCompany, "Компания-партнер — вне банка") {
+    System_Ext(partner, "Внешняя ИС партнерского CC", "Публичные ставки: полный импорт, ACK, сроки; API нет")
+    Person_Ext(partnerOperator, "Оператор партнерского CC", "Работает в собственной ИС партнера")
+}
+
+Rel(backoffice, abs, "Импорт XLS / утверждение", "Delphi / Oracle Net")
+Rel(abs, integration, "Публичная версия / outbox", "PL/SQL / Oracle Net")
+Rel(integration, cc, "Полная публичная версия", "Kafka / SASL_SSL")
+Rel(integration, exporter, "Версия + manifest", "Kafka / SASL_SSL")
+Rel(bankOperator, cc, "Ставка / версия / срок", "HTTPS")
+BiRel_D(exporter, partner, "CSV / manifest; ACK / сверка", "SFTP/SSH — допущение")
+Rel_R(partnerOperator, partner, "Действующие условия", "Интерфейс партнера")
+
+SHOW_LEGEND()
+@enduml

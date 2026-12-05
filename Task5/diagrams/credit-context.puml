@@ -1,0 +1,51 @@
+@startuml credit-context
+!include <C4/C4_Context>
+
+title ADR-003 · C4 L1 · Контекст нового Кредитного API
+LAYOUT_TOP_DOWN()
+skinparam backgroundColor #FFFFFF
+skinparam nodesep 35
+skinparam ranksep 55
+
+Person(visitor, "Новый клиент", "Лид или предварительная заявка")
+Person(customer, "Клиент интернет-банка", "Свои условия, счёт и OTP")
+Person(front, "Фронт-офис", "Идентификация и продолжение")
+Person(underwriter, "Кредитный бэк-офис", "Решение сотрудника")
+Person(operator, "Оператор кол-центра", "Обратный звонок по лиду")
+
+System_Ext(website, "Сайт банка", "Лид / паспорт и согласие БКИ")
+System_Ext(ibank, "Интернет-банк", ".NET 4.5; HTTPS-расширение")
+System(credit, "Кредитное API", "Новые заявки и статусы;\nпроекции, OTP и уведомления")
+System_Ext(abs, "АБС", "Рабочее место отделения;\nсчета и зачисление")
+System_Ext(integration, "Интеграционный контур", "Kafka + Java-адаптер АБС")
+System_Ext(pipeline, "Кредитный конвейер", "Camunda; мастер каталога,\nпроцесса и решений")
+System_Ext(scoring, "Основной скоринг", "Заявки и онлайн-БКИ")
+System_Ext(precalc, "Предодобренные предложения", "Выделенные модель и данные")
+System_Ext(crm, "CRM кол-центра", "Кредитные лиды")
+System_Ext(bki, "БКИ", "История по согласию;\nновый клиент — только БКИ")
+System_Ext(sms, "СМС-шлюз", "OTP, приглашения и статусы")
+
+Rel_D(visitor, website, "Подаёт лид / анкету", "HTTPS")
+Rel_D(customer, ibank, "Выбирает, подтверждает", "HTTPS")
+Rel_D(front, abs, "Проверяет личность", "Delphi UI")
+Rel_D(website, credit, "Передаёт лид / анкету", "REST/HTTPS")
+Rel_D(ibank, credit, "Каталог, заявка, OTP", "REST/HTTPS")
+Rel_R(abs, credit, "Продолжает ту же заявку", "REST/HTTPS; роли")
+Rel_R(credit, sms, "Отправляет OTP / статусы", "HTTPS")
+BiRel_D(credit, integration, "Команды / проекции", "Kafka/TLS")
+BiRel_D(abs, integration, "События / зачисление", "JDBC/TLS, PL/SQL")
+BiRel_D(integration, pipeline, "Заявки / каталог / решения", "Kafka/TLS")
+Rel_R(pipeline, scoring, "Запрашивает скоринг", "REST/HTTPS")
+Rel_D(scoring, bki, "Запрашивает историю", "REST/HTTPS")
+Rel_D(integration, scoring, "Обновляет признаки", "Kafka/TLS")
+BiRel_R(integration, precalc, "Данные / предложения", "Kafka/TLS")
+Rel_L(integration, crm, "Передаёт лид", "Kafka/TLS")
+Rel_U(operator, crm, "Обрабатывает лид", "HTTPS/UI")
+Rel_U(underwriter, pipeline, "Принимает решение", "HTTPS/UI Camunda")
+
+Lay_R(front, visitor)
+Lay_R(visitor, customer)
+Lay_R(website, ibank)
+
+SHOW_LEGEND()
+@enduml

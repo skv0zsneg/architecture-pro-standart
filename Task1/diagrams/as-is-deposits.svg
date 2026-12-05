@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1560" viewBox="0 0 2400 1560">
+<title>AS-IS — депозит и ставки</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<path fill="none" d="M30 25h2340v50H30z"/>
+<text x="32" y="58" font-family="Helvetica" font-size="28" font-weight="700">AS-IS — депозит и ставки</text>
+<path fill="#d5e8d4" stroke="#82b366" d="M30.5 230.5h240v100h-240z"/>
+<g font-family="Helvetica" font-size="21" font-weight="400">
+<text x="113.906" y="274.313">Клиент</text>
+<text x="55.688" y="299.5">Визит в отделение</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M430.5 230.5h300v100h-300z"/>
+<g font-family="Helvetica" font-size="21" font-weight="400">
+<text x="518.797" y="274.313">Фронт-офис</text>
+<text x="470.25" y="299.5">Сотрудник отделения</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M1000.5 230.5h340v100h-340z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1064.875" y="262.5">Депозитный бэк-офис</text>
+<text x="1095.984" y="286.5">50 сотрудников</text>
+<text x="1026.016" y="310.5">Владелец расчёта спецставки</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M1810.5 230.5h340v100h-340z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1879.719" y="262.5">Кредитный бэк-офис</text>
+<text x="1906" y="286.5">50 сотрудников</text>
+<text x="1834.047" y="310.5">Базовая ставка / риск клиента</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M1000.5 430.5h340v150h-340z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1040.344" y="463.5">АБС — депозитный раздел</text>
+<text x="1025.406" y="487.5">Изолирован от кредитного БО</text>
+<text x="1028.703" y="511.5">Работа с депозитной заявкой</text>
+<text x="1049.641" y="535.5">Фиксация согласованной</text>
+<text x="1137.641" y="559.5">ставки</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M1810.5 430.5h340v150h-340z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1855.422" y="475.5">АБС — кредитный раздел</text>
+<text x="1830.313" y="499.5">Изолирован от депозитного БО</text>
+<text x="1915.281" y="523.5">Анализ риска</text>
+<text x="1864.141" y="547.5">по конкретному клиенту</text>
+</g>
+<path fill="#fff2cc" stroke="#d6b656" d="M1000.5 760.5h340v150h-340z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1066.297" y="805.5">Excel депозитного БО</text>
+<text x="1016.313" y="829.5">Ввод разрешённых показателей</text>
+<text x="1069.563" y="853.5">конкретного клиента</text>
+<text x="1064.938" y="877.5">Расчёт СПЕЦСТАВКИ</text>
+</g>
+<path fill="#fff2cc" stroke="#d6b656" d="M1810.5 760.5h340v150h-340z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1881.375" y="805.5">Excel кредитного БО</text>
+<text x="1888.281" y="829.5">Ежедневно: только</text>
+<text x="1896.703" y="853.5">БАЗОВАЯ ставка</text>
+<text x="1907" y="877.5">Результат: XLS</text>
+</g>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M1810.5 960.5h340v150h-340z"/>
+<g font-family="Helvetica" font-size="19" font-weight="400">
+<text x="1822" y="996.516">Входы базовой ставки:</text>
+<text x="1822" y="1019.313">ставка ЦБ, кредитный риск,</text>
+<text x="1822" y="1042.109">состояние портфеля.</text>
+<text x="1822" y="1064.906">Каналы исходных данных</text>
+<text x="1822" y="1087.703">не заданы.</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M430.5 1140.5h340v190h-340z"/>
+<g font-family="Helvetica" font-size="21" font-weight="400">
+<text x="501.047" y="1191.531">АБС — фронт-офис</text>
+<text x="500.906" y="1216.719">Открытие депозита</text>
+<text x="480.25" y="1241.906">после согласия клиента</text>
+<text x="486.469" y="1267.094">Загрузка подписанных</text>
+<text x="541.266" y="1292.281">документов</text>
+</g>
+<path fill="#fff2cc" stroke="#d6b656" d="M1000.5 1190.5h1150v100h-1150z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1012" y="1234.5">Ручной путь клиента: обычно около 20 минут, со спецставкой — до часа.</text>
+<text x="1012" y="1258.5">Согласие и подписание документов — в отделении. Сайт и интернет-банк депозиты не продают.</text>
+</g>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M30.5 1380.5h2340v140H30.5z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="42" y="1424.313">Зелёный — участник; жёлтый — Excel / письма / ручные операции; голубой — раздел АБС; серый — пояснение. БО — бэк-офис.</text>
+<text x="42" y="1445.906">Три блока АБС — разделы одной системы Delphi / Oracle / PL/SQL. Стрелка — поток/действие; двунаправленная — запрос и ответ.</text>
+<text x="42" y="1467.5">Excel и почта — ручная работа, не автоинтеграция. Почтовая ИС и транспортные протоколы не заданы.</text>
+<text x="42" y="1489.094">Предварительная обработка обращения кол-центра и SMS-приглашение со ставкой показаны на схеме общих каналов.</text>
+</g>
+<g stroke="#666" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M280.24 280h139.52"/>
+<path fill="#666" d="m272.24 280 8-4v8Zm155.52 0-8 4v-8Z"/>
+</g>
+<path fill="none" d="M270 350h230v80H270z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="296.828" y="373">Обсуждение условий,</text>
+<text x="306.578" y="393.391">согласие и подпись</text>
+<text x="317.75" y="413.781">Личное общение</text>
+</g>
+<g stroke="#d6b656" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M740.24 280h249.52"/>
+<path fill="#d6b656" d="m732.24 280 8-4v8Zm265.52 0-8 4v-8Z"/>
+</g>
+<path fill="none" d="M740 380h190v130H740z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="742" y="403">Запрос ставки;</text>
+<text x="742" y="423.391">ответ с рассчитанной</text>
+<text x="742" y="443.781">спецставкой</text>
+<text x="742" y="464.172">Письма;</text>
+<text x="742" y="484.563">протокол не задан</text>
+</g>
+<g stroke="#d6b656" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M1340 280h459.76"/>
+<path fill="#d6b656" d="m1807.76 280-8 4v-8Z"/>
+</g>
+<path fill="none" d="M1360 200h430v65h-430z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="1415.641" y="224">Спецставка: запрос анализа клиента</text>
+<text x="1458.625" y="245.594">Письма; протокол не задан</text>
+</g>
+<g stroke="#6c8ebf" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M1170 340.24v79.52"/>
+<path fill="#6c8ebf" d="m1170 332.24 4 8h-8Zm0 95.52-4-8h8Z"/>
+</g>
+<path fill="none" d="M1190 350h340v60h-340z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="1192" y="373">Delphi-клиент;</text>
+<text x="1192" y="393.391">транспорт не задан</text>
+</g>
+<g stroke="#6c8ebf" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M1980 340.24v79.52"/>
+<path fill="#6c8ebf" d="m1980 332.24 4 8h-8Zm0 95.52-4-8h8Z"/>
+</g>
+<path fill="none" d="M2170 350h200v80h-200z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="2172" y="373">Анализ клиента</text>
+<text x="2172" y="393.391">Delphi; транспорт</text>
+<text x="2172" y="413.781">не задан</text>
+</g>
+<g stroke="#d6b656" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M1810 505h-230V310h-229.76"/>
+<path fill="#d6b656" d="m1342.24 310 8-4v8Z"/>
+</g>
+<path fill="none" d="M1380 530h400v120h-400z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="1382" y="554">Кредитный БО передаёт</text>
+<text x="1382" y="575.594">разрешённые показатели риска</text>
+<text x="1382" y="597.188">конкретного клиента → деп. БО</text>
+<text x="1382" y="618.781">Письма; протокол не задан</text>
+</g>
+<g stroke="#d6b656" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M1051 340.24V360H940v475h49.76"/>
+<path fill="#d6b656" d="m1051 332.24 4 8h-8ZM997.76 835l-8 4v-8Z"/>
+</g>
+<path fill="none" d="M670 620h250v100H670z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="672" y="644">Полученные показатели:</text>
+<text x="672" y="665.594">ручной ввод в Excel</text>
+<text x="672" y="687.188">и расчёт спецставки</text>
+</g>
+<g stroke="#d6b656" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M2150 280h220v555h-209.76"/>
+<path fill="#d6b656" d="m2152.24 835 8-4v8Z"/>
+</g>
+<path fill="none" d="M2180 660h170v100h-170z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="2182" y="684">Ежедневно:</text>
+<text x="2182" y="705.594">базовая ставка</text>
+<text x="2182" y="727.188">Ручной расчёт</text>
+</g>
+<g stroke="#d6b656" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M1810 835h-459.76"/>
+<path fill="#d6b656" d="m1342.24 835 8-4v8Z"/>
+</g>
+<path fill="none" d="M1360 850h430v120h-430z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="1424.906" y="874">ЕЖЕДНЕВНО: XLS базовой ставки</text>
+<text x="1421.625" y="895.594">Кредитный БО вручную отправляет</text>
+<text x="1464.938" y="917.188">депозитному БО по почте</text>
+<text x="1493.891" y="938.781">Протокол не задан</text>
+</g>
+<g stroke="#6c8ebf" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M520 330v799.76"/>
+<path fill="#6c8ebf" d="m520 1137.76-4-8h8Z"/>
+</g>
+<path fill="none" d="M540 910h350v170H540z"/>
+<g font-family="Helvetica" font-size="19" font-weight="400">
+<text x="542" y="935">После согласия клиента:</text>
+<text x="542" y="957.797">открыть депозит;</text>
+<text x="542" y="980.594">загрузить подписанные</text>
+<text x="542" y="1003.391">документы в АБС</text>
+<text x="542" y="1026.188">Delphi-клиент;</text>
+<text x="542" y="1048.984">транспорт не задан</text>
+</g>
+</svg>

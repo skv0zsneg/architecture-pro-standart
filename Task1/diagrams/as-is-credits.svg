@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1330" viewBox="0 0 1900 1330">
+<title>AS-IS — кредит, скоринг и три batch</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<path fill="none" d="M30 25h1840v50H30z"/>
+<text x="32" y="58" font-family="Helvetica" font-size="28" font-weight="700">AS-IS — кредит</text>
+<path fill="#fff2cc" stroke="#d6b656" d="M30.5 100.5h1840v70H30.5z"/>
+<g font-family="Helvetica" font-size="19" font-weight="400">
+<text x="42" y="130.703">Три суточных batch-этапа: B1 — вход заявки; B2 — признаки скоринга из двух источников; B3 — возврат финального одобрения.</text>
+<text x="42" y="153.5">API скоринга и онлайн-БКИ не устраняют эти ожидания. Финальное решение принимает сотрудник.</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M30.5 220.5h220v100h-220z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="105.609" y="264.5">Клиент</text>
+<text x="50.172" y="288.5">Визит в отделение</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M350.5 220.5h280v100h-280z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="431.703" y="264.5">Фронт-офис</text>
+<text x="383.484" y="288.5">Создаёт заявку в АБС</text>
+</g>
+<path fill="#d5e8d4" stroke="#82b366" d="M850.5 220.5h330v100h-330z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="914.719" y="252.5">Кредитный бэк-офис</text>
+<text x="854.719" y="276.5">Сотрудник рассматривает заявку</text>
+<text x="911.047" y="300.5">и принимает решение</text>
+</g>
+<path fill="#e1d5e7" stroke="#9673a6" d="M1450.5 220.5h340v100h-340z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1501.422" y="252.5">БКИ — внешняя система</text>
+<text x="1485.938" y="276.5">Кредитная история клиента</text>
+<text x="1575.156" y="300.5">REST API</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M350.5 490.5h300v170h-300z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="479.375" y="521.5">АБС</text>
+<text x="390.5" y="545.5">Delphi / Oracle / PL/SQL</text>
+<text x="399.281" y="569.5">Заявка фронт-офиса</text>
+<text x="411.406" y="593.5">После финального</text>
+<text x="446.375" y="617.5">одобрения:</text>
+<text x="375.234" y="641.5">зачисление средств / учёт</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M930.5 490.5h330v170h-330z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="994.313" y="545.5">Кредитный конвейер</text>
+<text x="984.391" y="569.5">Camunda / Java / Oracle</text>
+<text x="1009.297" y="593.5">Банк + подрядчик</text>
+<text x="950.172" y="617.5">Заявки и решения сотрудника</text>
+</g>
+<path fill="#dae8fc" stroke="#6c8ebf" d="M1530.5 490.5h340v170h-340z"/>
+<g font-family="Helvetica" font-size="20" font-weight="400">
+<text x="1613.781" y="533.5">Система скоринга</text>
+<text x="1551.969" y="557.5">Python / Flask / PostgreSQL / ML</text>
+<text x="1581.156" y="581.5">Собственная разработка</text>
+<text x="1552.484" y="605.5">Оценка по внутренним данным</text>
+<text x="1592.313" y="629.5">и онлайн-истории БКИ</text>
+</g>
+<g stroke="#666" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M250 270h89.76"/>
+<path fill="#666" d="m347.76 270-8 4v-8Z"/>
+</g>
+<path fill="none" d="M250 320h100v60H250z"/>
+<g font-family="Helvetica" font-size="17" font-weight="400">
+<text x="271.188" y="343">Визит /</text>
+<text x="269.797" y="363.391">данные</text>
+</g>
+<g stroke="#6c8ebf" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M490 320v159.76"/>
+<path fill="#6c8ebf" d="m490 487.76-4-8h8Z"/>
+</g>
+<path fill="none" d="M510 370h280v90H510z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="512" y="394">Заявка / данные клиента</text>
+<text x="512" y="415.594">Delphi-клиент;</text>
+<text x="512" y="437.188">транспорт не задан</text>
+</g>
+<g stroke="#6c8ebf" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M1015 330.24v149.52"/>
+<path fill="#6c8ebf" d="m1015 322.24 4 8h-8Zm0 165.52-4-8h8Z"/>
+</g>
+<path fill="none" d="M1040 370h280v90h-280z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="1042" y="394">Просмотр результатов;</text>
+<text x="1042" y="415.594">ручное решение</text>
+<text x="1042" y="437.188">UI; протокол не задан</text>
+</g>
+<g stroke="#d79b00" stroke-miterlimit="10" stroke-width="3">
+<path fill="none" d="M650.5 550h267.65"/>
+<path fill="#d79b00" d="m927.15 550-9 4.5v-9Z"/>
+</g>
+<path fill="none" d="M660 550h260v110H660z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="735.578" y="574">B1 — заявка</text>
+<text x="725.672" y="595.594">DB-интеграция</text>
+<text x="734.359" y="617.188">1 раз в сутки</text>
+<text x="708.891" y="638.781">Протокол не задан</text>
+</g>
+<g stroke="#6c8ebf" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M1270.24 549.5h249.52"/>
+<path fill="#6c8ebf" d="m1262.24 549.5 8-4v8Zm265.52 0-8 4v-8Z"/>
+</g>
+<path fill="none" d="M1270 560h250v100h-250z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="1314.297" y="584">Запрос / результат</text>
+<text x="1337.156" y="605.594">скоринга: API</text>
+<text x="1310.484" y="627.188">Транспорт не задан</text>
+</g>
+<g stroke="#9673a6" stroke-miterlimit="10" stroke-width="2">
+<path fill="none" d="M1620 479.76V330.24"/>
+<path fill="#9673a6" d="m1620 487.76-4-8h8Zm0-165.52 4 8h-8Z"/>
+</g>
+<path fill="none" d="M1640 370h230v90h-230z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="1642" y="394">Запрос / история</text>
+<text x="1642" y="415.594">REST API — онлайн</text>
+<text x="1642" y="437.188">в момент скоринга</text>
+</g>
+<g stroke="#d79b00" stroke-miterlimit="10" stroke-width="3">
+<path fill="none" d="M930.5 626.5h-30v114h-340v-67.65"/>
+<path fill="#d79b00" d="m560.5 663.85 4.5 9h-9Z"/>
+</g>
+<path fill="none" d="M570 760h600v70H570z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="572" y="784">B3 — финальные одобрения → АБС → зачисление</text>
+<text x="572" y="805.594">Пакетная передача 1 раз в сутки; транспорт не задан</text>
+</g>
+<g stroke="#d79b00" stroke-miterlimit="10" stroke-width="3">
+<path fill="none" d="M1240.5 660.5v230h570V672.85"/>
+<path fill="#d79b00" d="m1810.5 663.85 4.5 9h-9Z"/>
+</g>
+<path fill="none" d="M1060 910h500v100h-500z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="1062" y="934">B2 / конвейер: номера платежей,</text>
+<text x="1062" y="955.594">привязки к кредитным договорам</text>
+<text x="1062" y="977.188">Из БД 1 раз в сутки; протокол не задан</text>
+</g>
+<g stroke="#d79b00" stroke-miterlimit="10" stroke-width="3">
+<path fill="none" d="M400.5 660.5v400h1190V672.85"/>
+<path fill="#d79b00" d="m1590.5 663.85 4.5 9h-9Z"/>
+</g>
+<path fill="none" d="M450 1080h680v70H450z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="452" y="1104">B2 / АБС: клиент и платежи</text>
+<text x="452" y="1125.594">Из БД АБС 1 раз в сутки; протокол не задан</text>
+</g>
+<path fill="#f5f5f5" stroke="#b3b3b3" d="M30.5 1190.5h1840v110H30.5z"/>
+<g font-family="Helvetica" font-size="18" font-weight="400">
+<text x="42" y="1230.109">Зелёный — участник; голубой — банковская ИС; фиолетовый — внешняя ИС; серый — пояснение. Золотые стрелки — суточные этапы, синие — работа в ИС/API.</text>
+<text x="42" y="1251.703">Стрелка — поток/действие; двунаправленная — запрос/ответ. REST задан только для БКИ; прочие протоколы не заданы.</text>
+<text x="42" y="1273.297">B2 — два отдельных потока; синхронность не задана. Пересечения линий не соединяют потоки. Онлайн-заявок на кредит сейчас нет.</text>
+</g>
+</svg>
