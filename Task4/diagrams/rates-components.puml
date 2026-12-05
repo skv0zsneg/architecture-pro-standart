@@ -1,0 +1,40 @@
+@startuml rates-components
+!include <C4/C4_Component>
+skinparam backgroundColor #FFFFFF
+
+title ADR-002 — L3: один контейнер «Сервис экспорта ставок»
+LAYOUT_LEFT_RIGHT()
+
+System_Ext(abs, "АБС", "Oracle: публичный снимок + outbox")
+Container_Ext(adapter, "Интеграционный адаптер АБС", "Java Spring Boot", "Пакетное чтение; лимиты АБС; повторы")
+Container_Ext(kafka, "Kafka банка", "Kafka / SASL_SSL", "Публичный topic: версия, записи, manifest")
+System_Ext(cc, "Внутренняя система CC банка", "Независимая проекция PostgreSQL; версии и сроки")
+
+Container_Boundary(exporter, "Сервис экспорта ставок — один контейнер Java Spring Boot") {
+    Component(consumer, "Прием публикаций", "Kafka consumer", "Записи/manifest; commit после сохранения")
+    Component(projection, "Проверка и проекция", "Java-компонент", "Публичные поля; staging, полнота, checksum, сроки")
+    Component(files, "Сборка полного пакета", "Java-компонент", "Неизменяемый CSV UTF-8 + manifest/SHA-256")
+    Component(delivery, "Доставка и подтверждения", "Java / SFTP client", "Rename/ready; ACK, повторы и журнал")
+    Component(scheduler, "Планировщик и сверка", "Java-компонент", "Backoff, сверка, lag/validTo и эскалации")
+}
+
+ContainerDb_Ext(db, "БД экспортера — вне контейнера", "MS SQL", "Своя БД/схема: staging, снимки, пакеты, журнал/блокировки")
+System_Ext(partner, "Внешняя ИС партнерского CC", "Другая компания; полный импорт/ACK; validFrom/validTo")
+System_Ext(monitoring, "Мониторинг банка", "Lag, неполная версия, ACK timeout, просрочка")
+
+Rel(abs, adapter, "Снимок по версии / outbox", "PL/SQL / Oracle Net")
+Rel(adapter, kafka, "Записи + manifest", "Kafka / SASL_SSL")
+Rel(kafka, cc, "Публичная версия", "Kafka / SASL_SSL")
+Rel(kafka, consumer, "Записи / manifest / дубли", "Kafka / SASL_SSL")
+Rel(consumer, projection, "Сохраняет часть версии", "In-process")
+Rel(projection, db, "Снимок + задание атомарно", "SQL / TLS")
+Rel(files, db, "Снимок / метаданные пакета", "SQL / TLS")
+Rel(scheduler, db, "Задания / блокировки", "SQL / TLS")
+Rel(scheduler, delivery, "Доставка / повтор / сверка", "In-process")
+Rel(delivery, files, "Неизменяемый пакет", "In-process")
+Rel(delivery, db, "ACK / retryAt / ошибки", "SQL / TLS")
+Rel(delivery, partner, "CSV / ready; чтение ACK", "SFTP/SSH — допущение")
+Rel(scheduler, monitoring, "Метрики / алерты", "HTTPS / TLS")
+
+SHOW_LEGEND()
+@enduml
